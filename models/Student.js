@@ -1,0 +1,2 @@
+const mongoose=require('mongoose');
+module.exports=mongoose.model('Student',new mongoose.Schema({name:String,email:String,phone:String,college:String,branch:String,about:String,github:String,linkedin:String},{timestamps:true}));
